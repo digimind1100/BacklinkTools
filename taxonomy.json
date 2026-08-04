@@ -1,0 +1,18 @@
+{
+  "linkedin.com": {
+    "platform": "LinkedIn",
+    "category": "Profile Platform",
+    "action": "Create Company Profile",
+    "submission": "Profile Creation",
+    "automation": "Yes",
+    "priority": 5
+  },
+  "github.com": {
+    "platform": "GitHub",
+    "category": "Developer Platform",
+    "action": "Create Repository",
+    "submission": "Repository",
+    "automation": "Yes",
+    "priority": 5
+  }
+}
